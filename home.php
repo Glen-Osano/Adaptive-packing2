@@ -127,7 +127,7 @@
     </header>
     <main>
         <h2>Your Reliable Parking Solution</h2>
-        <p>Register and book your spot with ease. Keep track of your reservations and payments all in one place.</p>
+        <p>Register and book your spot with ease. Keeps track of your reservations and payments all in one place.</p>
 
         <?php
         
