@@ -1,0 +1,306 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.dashboard {
+    font-family: Arial, sans-serif;
+    padding: 11px;
+    background-color: #f4f4f4;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    color: #333;
+}
+
+nav {
+   /* margin: 1rem 0; */
+    display: flex;
+    gap: 10px;
+    justify-content: space-around;
+    background-color: #013378; 
+    padding: 10px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #dd9933;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+	font-weight: bold;
+}
+
+nav a:hover {
+    background-color: #ffcc00;
+    color: #333;
+}
+
+.overview {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.card {
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    background-color: #fff;
+    text-align: center;
+    width: 200px;
+}
+
+.card p {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.green {
+    color: green;
+}
+
+.red {
+    color: red;
+}
+
+.grey {
+    color: grey;
+}
+
+.actions {
+    margin-top: 20px;
+}
+
+.actions ul {
+    list-style-type: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.actions ul li a {
+    color: #007bff;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 10px;
+    border-radius: 4px;
+    background-color: #f1f1f1;
+    transition: background-color 0.3s ease;
+}
+
+.actions ul li a:hover {
+    background-color: #e0e0e0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .overview {
+        flex-direction: column;
+        align-items: center;
+    }
+    .card {
+        width: 80%;
+    }
+    nav {
+        flex-direction: column;
+    }
+    nav a {
+        margin: 5px 0;
+    }
+}
+
+
+.manage-slots {
+    width: 100%;
+   /* max-width: 900px; */
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.slot-form {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+    gap: 15px;
+}
+
+.slot-form label {
+    flex: 1;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.slot-form input[type="text"], .slot-form select {
+    flex: 2;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.save-btn {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.slots-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.slots-table th, .slots-table td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.slots-table th {
+    background-color: #f4f4f4;
+}
+
+.slots-table .status.available {
+    color: green;
+    font-weight: bold;
+}
+
+.slots-table .status.occupied {
+    color: red;
+    font-weight: bold;
+}
+
+.slots-table .status.reserved {
+    color: orange;
+    font-weight: bold;
+}
+
+.edit-btn, .delete-btn {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.delete-btn {
+    color: #e74c3c;
+}
+
+.edit-btn:hover, .delete-btn:hover {
+    text-decoration: underline;
+}
+
+
+.reservations {
+    width: 100%;
+   /* max-width: 1000px; */
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.reservations-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.reservations-table th, .reservations-table td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.reservations-table th {
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+.reject-btn {
+    background-color: #e74c3c;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.reject-btn:hover {
+    background-color: #c0392b;
+    text-decoration: underline;
+}
+
+.reserve-slot {
+	width: 100%;
+	/* max-width: 900px; */
+	background: white;
+	padding: 30px;
+	border-radius: 8px;
+	box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+
+
+ .sidebar {
+            width: 250px;
+            background-color: #013378;
+            color: #fff;
+            padding: 15px;
+            height: 100vh;
+            position: fixed;
+        }
+.sidebar h2 {
+            text-align: center;
+            color: #f0f0f0;
+        }
+.sidebar a {
+            display: block;
+            color: #dd9933;
+            text-decoration: none;
+            padding: 10px;
+            margin: 5px 0;
+            border-radius: 5px;
+			font-weight: bold;
+        }
+.sidebar a:hover {
+            background-color: #555;
+        }
+.content {
+            margin-left: 240px;
+           /* padding: 20px; */
+            flex-grow: 1;
+        }
+
